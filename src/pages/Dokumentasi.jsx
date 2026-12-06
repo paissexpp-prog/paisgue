@@ -138,7 +138,7 @@ export default function Dokumentasi() {
     );
   };
 
-  const baseUrl = 'https://api.ruangotp.net/api';
+  const baseUrl = 'https://api.ruangotp.io/api';
 
   // ================================================================
   // SINGLE API DOCS CONFIGURATION
