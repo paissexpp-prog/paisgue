@@ -12,6 +12,7 @@ export default function Navbar() {
   const navigate = useNavigate();
   const token = localStorage.getItem('token');
   const isAuthPage = ['/login', '/register'].includes(location.pathname);
+  const isWelcomePage = location.pathname === '/';
 
   // Helper agar navbar hilang di halaman login/regis jika diinginkan
   // if (isAuthPage) return null; 
@@ -124,7 +125,7 @@ export default function Navbar() {
                 </button>
               </>
             ) : (
-              !isAuthPage && (
+              !isAuthPage && !isWelcomePage && (
                 <Link to="/login" className={`rounded-full px-5 py-2 text-sm font-bold transition-all ${color.btn}`}>
                   Masuk
                 </Link>
