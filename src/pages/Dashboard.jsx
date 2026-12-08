@@ -289,7 +289,7 @@ const Dashboard = () => {
                 <img 
                   src={item.gambar} 
                   alt={`Promo ${index + 1}`} 
-                  className="w-full h-40 object-cover bg-slate-200 dark:bg-slate-800"
+                  className="w-full h-auto block bg-slate-200 dark:bg-slate-800"
                   loading="lazy"
                 />
               </a>
