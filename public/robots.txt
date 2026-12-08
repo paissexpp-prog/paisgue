@@ -6,13 +6,12 @@ Disallow: /order
 Disallow: /history
 Disallow: /referral
 Disallow: /maintenance
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /ketentuan
+Disallow: /api/dev
 
 Allow: /
-Allow: /login
-Allow: /register
-Allow: /forgot-password
-Allow: /ketentuan
-Allow: /api/dev
 
 Sitemap: https://ruangotp.io/sitemap.xml
-

@@ -22,7 +22,7 @@ export default function Welcome() {
           property="og:description"
           content="Layanan RuangOTP telah ditutup secara permanen. Cek informasi resmi mengenai refund melalui Telegram t.me/ruangotp."
         />
-        <meta property="og:image" content="https://cdn.nekohime.site/file/uoprd9bu.jpeg" />
+        <meta property="og:image" content="https://postimg.cc/dLDqxsDK" />
         <meta property="og:locale" content="id_ID" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@ruangotp" />
@@ -31,7 +31,7 @@ export default function Welcome() {
           name="twitter:description"
           content="Layanan RuangOTP telah ditutup secara permanen. Cek informasi refund di t.me/ruangotp."
         />
-        <meta name="twitter:image" content="https://cdn.nekohime.site/file/uoprd9bu.jpeg" />
+        <meta name="twitter:image" content="https://postimg.cc/dLDqxsDK" />
         <meta name="robots" content="index, follow" />
         <meta name="language" content="Indonesian" />
         <meta name="author" content="RuangOTP" />
@@ -54,7 +54,7 @@ export default function Welcome() {
           {/* Logo & Brand */}
           <div className="mb-6 flex flex-col items-center text-center">
             <img
-              src="https://cdn.nekohime.site/file/uoprd9bu.jpeg"
+              src="https://postimg.cc/dLDqxsDK"
               alt="RuangOTP Logo"
               className="mb-4 h-16 w-16 rounded-full border-2 border-slate-200 object-cover shadow-md dark:border-slate-700"
             />

@@ -12,68 +12,13 @@
 
   <url>
     <loc>https://ruangotp.io/</loc>
-    <lastmod>2026-04-10</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://cdn.nekohime.site/file/uoprd9bu.jpeg</image:loc>
-      <image:title>RuangOTP - Platform OTP Tercepat &amp; Termurah</image:title>
-      <image:caption>RuangOTP adalah platform penyedia solusi verifikasi OTP untuk kebutuhan bisnis, pengembangan aplikasi, dan pengujian sistem. Mendukung integrasi API serta berbagai kebutuhan testing dan validasi layanan digital secara praktis dan otomatis.</image:caption>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://ruangotp.io/login</loc>
-    <lastmod>2026-04-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.nekohime.site/file/uoprd9bu.jpeg</image:loc>
-      <image:title>Login Member RuangOTP</image:title>
-      <image:caption>Masuk ke akun RuangOTP untuk membeli nomor virtual dan menerima SMS OTP.</image:caption>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://ruangotp.io/register</loc>
-    <lastmod>2026-04-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.nekohime.site/file/uoprd9bu.jpeg</image:loc>
-      <image:title>Daftar Akun RuangOTP Gratis</image:title>
-      <image:caption>Buat akun RuangOTP gratis dan mulai beli nomor virtual OTP untuk semua kebutuhan verifikasi kamu.</image:caption>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://ruangotp.io/forgot-password</loc>
-    <lastmod>2026-04-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://ruangotp.io/ketentuan</loc>
-    <lastmod>2026-04-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <image:image>
-      <image:loc>https://cdn.nekohime.site/file/uoprd9bu.jpeg</image:loc>
-      <image:title>Ketentuan Layanan - RuangOTP</image:title>
-      <image:caption>Syarat dan ketentuan penggunaan layanan RuangOTP. Harap baca dan pahami kebijakan layanan Virtual Number &amp; OTP kami sebelum mendaftar.</image:caption>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://ruangotp.io/api/dev</loc>
-    <lastmod>2026-04-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://cdn.nekohime.site/file/uoprd9bu.jpeg</image:loc>
-      <image:title>Dokumentasi API - RuangOTP</image:title>
-      <image:caption>Integrasi mudah layanan OTP RuangOTP ke sistem Anda dengan Dokumentasi API yang lengkap dan interaktif.</image:caption>
+      <image:loc>https://postimg.cc/dLDqxsDK</image:loc>
+      <image:title>RuangOTP - Pemberitahuan Penutupan Layanan Permanen</image:title>
+      <image:caption>Layanan RuangOTP telah ditutup secara permanen. Silakan cek informasi resmi di channel Telegram t.me/ruangotp untuk melakukan proses pengajuan refund.</image:caption>
     </image:image>
   </url>
 

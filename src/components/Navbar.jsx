@@ -15,7 +15,7 @@ export default function Navbar() {
         <Link to="/" className="flex items-center gap-3 group">
           {/* Gambar Logo */}
           <img 
-            src="https://cdn.nekohime.site/file/uoprd9bu.jpeg" 
+            src="https://postimg.cc/dLDqxsDK" 
             alt="RuangOTP Logo" 
             className="h-10 w-10 rounded-full object-cover shadow-sm border border-slate-200 dark:border-slate-700 transition-transform group-hover:scale-105"
           />
