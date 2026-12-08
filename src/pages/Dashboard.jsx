@@ -86,11 +86,13 @@ const Dashboard = () => {
 
   const [loading, setLoading] = useState(true);
 
-  // State untuk menyimpan data DNS (Banner Promo)
-  const [banners, setBanners] = useState(() => {
-    const cachedBanners = localStorage.getItem('ruangotp_dns_cache');
-    return cachedBanners ? JSON.parse(cachedBanners) : [];
-  });
+  // State Banner Promo statis (pengganti pemanggilan endpoint /dns)
+  const [banners] = useState([
+    {
+      gambar: 'https://cdn.nekohime.site/file/jopkvehb.png',
+      link: 'https://t.me/ruangotp/1772'
+    }
+  ]);
 
   // State untuk Layanan Populer
   const [popularServices, setPopularServices] = useState([]);
@@ -147,23 +149,6 @@ const Dashboard = () => {
     }
   };
 
-  const fetchBanners = async () => {
-    try {
-      const cachedTime = localStorage.getItem('ruangotp_dns_time');
-      const now = Date.now();
-      if (!cachedTime || (now - parseInt(cachedTime)) > 300000) {
-        const res = await api.get('/dns');
-        if (res.data && res.data.success) {
-          setBanners(res.data.data);
-          localStorage.setItem('ruangotp_dns_cache', JSON.stringify(res.data.data));
-          localStorage.setItem('ruangotp_dns_time', now.toString());
-        }
-      }
-    } catch (error) {
-      // Silent error
-    }
-  };
-
   const loadPopularServices = async () => {
     const CACHE_KEY = 'otp_services_v12';
     const cachedData = localStorage.getItem(CACHE_KEY);
@@ -203,13 +188,8 @@ const Dashboard = () => {
 
   useEffect(() => {
     fetchUserData();
-    fetchBanners();
     loadPopularServices();
     fetchAnnouncements();
-
-    const bannerInterval = setInterval(() => {
-      if (!document.hidden) fetchBanners();
-    }, 300000);
 
     const announcementInterval = setInterval(() => {
       if (!document.hidden) fetchAnnouncements();
@@ -221,7 +201,6 @@ const Dashboard = () => {
     document.addEventListener('visibilitychange', handleVisibilityChange);
 
     return () => {
-      clearInterval(bannerInterval);
       clearInterval(announcementInterval);
       document.removeEventListener('visibilitychange', handleVisibilityChange);
     };
@@ -278,7 +257,6 @@ const Dashboard = () => {
                 className="rounded-xl bg-slate-100 p-2 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
                 onClick={() => {
                   fetchUserData();
-                  fetchBanners();
                   loadPopularServices();
                   fetchAnnouncements();
                 }}
