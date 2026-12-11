@@ -11,7 +11,7 @@ export default function Welcome() {
         <title>RuangOTP - Pemberitahuan Penutupan Layanan Permanen</title>
         <meta
           name="description"
-          content="Layanan RuangOTP telah ditutup secara permanen. Silakan cek informasi resmi di channel Telegram t.me/ruangotp untuk melakukan proses refund."
+          content="Layanan RuangOTP telah ditutup secara permanen. Silakan cek informasi resmi di channel Telegram t.me/ruangotp untuk melakukan proses pengajuan refund."
         />
         <link rel="canonical" href="https://ruangotp.io/" />
         <meta property="og:type" content="website" />
@@ -22,7 +22,7 @@ export default function Welcome() {
           property="og:description"
           content="Layanan RuangOTP telah ditutup secara permanen. Cek informasi resmi mengenai refund melalui Telegram t.me/ruangotp."
         />
-        <meta property="og:image" content="https://postimg.cc/dLDqxsDK" />
+        <meta property="og:image" content="https://cdn.nekohime.site/file/uoprd9bu.jpeg" />
         <meta property="og:locale" content="id_ID" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@ruangotp" />
@@ -31,7 +31,7 @@ export default function Welcome() {
           name="twitter:description"
           content="Layanan RuangOTP telah ditutup secara permanen. Cek informasi refund di t.me/ruangotp."
         />
-        <meta name="twitter:image" content="https://postimg.cc/dLDqxsDK" />
+        <meta name="twitter:image" content="https://cdn.nekohime.site/file/uoprd9bu.jpeg" />
         <meta name="robots" content="index, follow" />
         <meta name="language" content="Indonesian" />
         <meta name="author" content="RuangOTP" />
@@ -49,12 +49,23 @@ export default function Welcome() {
       </div>
 
       {/* Konten Utama */}
-      <main className="mx-auto flex w-full max-w-2xl flex-1 items-center justify-center px-6 py-12 sm:py-20">
-        <div className="w-full overflow-hidden rounded-3xl border border-slate-200/80 bg-white/90 p-7 shadow-xl backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/90 sm:p-10">
+      <main className="mx-auto flex w-full max-w-3xl flex-1 items-center justify-center px-6 py-10 sm:py-16">
+        <div className="w-full overflow-hidden rounded-3xl border border-slate-200/80 bg-white/90 p-6 shadow-xl backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/90 sm:p-10">
+          {/* Ilustrasi Penutupan */}
+          <div className="mb-7 overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-2 shadow-sm dark:border-slate-700/80 sm:p-3">
+            <img
+              src="/ilustrasi-penutupan.svg"
+              alt="Ilustrasi Penutupan Layanan RuangOTP"
+              width={780}
+              height={500}
+              className="mx-auto h-auto w-full max-w-[780px] rounded-xl object-contain"
+            />
+          </div>
+
           {/* Logo & Brand */}
           <div className="mb-6 flex flex-col items-center text-center">
             <img
-              src="https://postimg.cc/dLDqxsDK"
+              src="https://cdn.nekohime.site/file/uoprd9bu.jpeg"
               alt="RuangOTP Logo"
               className="mb-4 h-16 w-16 rounded-full border-2 border-slate-200 object-cover shadow-md dark:border-slate-700"
             />

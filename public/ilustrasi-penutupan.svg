@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="500" viewBox="0 0 780 500" fill="none" role="img" aria-labelledby="judul deskripsi" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="judul">Toko RuangOTP tutup permanen</title>
+  <desc id="deskripsi">Ilustrasi animasi toko dengan rolling door yang turun, papan TUTUP PERMANEN yang berayun, gembok, seorang wanita melambaikan tangan perpisahan, bulan, bintang, hati, dan pesawat kertas menuju channel informasi.</desc>
+
+  <defs>
+    <filter id="bayangan" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#6C5CE7" flood-opacity="0.18"/>
+    </filter>
+    <mask id="bulan" maskUnits="userSpaceOnUse" x="-30" y="-30" width="60" height="60">
+      <rect x="-30" y="-30" width="60" height="60" fill="#FFFFFF"/>
+      <circle cx="10" cy="-6" r="18" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <style>
+    .float, .sway, .shutter, .jatuh, .pop, .napas, .kedip, .naik, .kerlip {
+      transform-box: fill-box;
+    }
+
+    /* Elemen dekorasi melayang */
+    .float { animation: float 5s ease-in-out infinite; transform-origin: 50% 50%; }
+    .float.f1 { animation-delay: -1s; animation-duration: 4.4s; }
+    .float.f2 { animation-delay: -2.5s; animation-duration: 5.6s; }
+    .float.f3 { animation-delay: -3.5s; animation-duration: 6.2s; }
+    .float.f4 { animation-delay: -0.5s; animation-duration: 4.8s; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(8deg); }
+    }
+
+    /* Bintang berkerlip */
+    .kerlip { transform-origin: 50% 50%; animation: kerlip 2.6s ease-in-out infinite; }
+    .kerlip.k2 { animation-delay: -0.9s; animation-duration: 3.1s; }
+    .kerlip.k3 { animation-delay: -1.7s; animation-duration: 2.2s; }
+    @keyframes kerlip {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(0.55); opacity: 0.45; }
+    }
+
+    /* Tanaman bergoyang */
+    .sway { transform-origin: 50% 100%; animation: sway 3.6s ease-in-out infinite; }
+    .sway.s2 { animation-delay: -1.2s; animation-duration: 4.2s; }
+    .sway.s3 { animation-delay: -2.4s; animation-duration: 3.2s; }
+    @keyframes sway {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(5deg); }
+    }
+
+    /* Rolling door turun (siklus 8 detik) */
+    .shutter { transform-origin: 50% 0%; animation: turun 8s ease-in-out infinite both; }
+    @keyframes turun {
+      0%, 6% { transform: scaleY(0); }
+      30%, 92% { transform: scaleY(1); }
+      100% { transform: scaleY(0); }
+    }
+
+    /* Papan TUTUP jatuh lalu berayun */
+    .jatuh { animation: jatuh 8s ease-in-out infinite both; }
+    @keyframes jatuh {
+      0%, 30% { transform: translateY(-40px); opacity: 0; }
+      38% { transform: translateY(5px); opacity: 1; }
+      42%, 92% { transform: translateY(0); opacity: 1; }
+      98%, 100% { transform: translateY(-40px); opacity: 0; }
+    }
+    .ayun { animation: ayun 3.2s ease-in-out infinite; }
+    @keyframes ayun {
+      0%, 100% { transform: rotate(-6deg); }
+      50% { transform: rotate(6deg); }
+    }
+    .ayun2 { animation: ayun2 2.6s ease-in-out infinite; }
+    @keyframes ayun2 {
+      0%, 100% { transform: rotate(-5deg); }
+      50% { transform: rotate(5deg); }
+    }
+
+    /* Gembok muncul */
+    .pop { transform-origin: 50% 50%; animation: kunci 8s ease-in-out infinite both; }
+    @keyframes kunci {
+      0%, 40% { transform: scale(0); }
+      46% { transform: scale(1.2); }
+      50%, 92% { transform: scale(1); }
+      98%, 100% { transform: scale(0); }
+    }
+
+    /* Hati melayang naik */
+    .naik { animation: naik 2.8s ease-out infinite; opacity: 0; }
+    .naik.n2 { animation-delay: 1.4s; }
+    @keyframes naik {
+      0% { transform: translate(0, 0) scale(0.5); opacity: 0; }
+      15% { opacity: 1; }
+      100% { transform: translate(14px, -46px) scale(1); opacity: 0; }
+    }
+
+    /* Wanita melambaikan tangan */
+    .lambai { transform-origin: 266px 296px; animation: lambai 1.2s ease-in-out infinite; }
+    @keyframes lambai {
+      0%, 100% { transform: rotate(-14deg); }
+      50% { transform: rotate(14deg); }
+    }
+    .napas { transform-origin: 50% 100%; animation: napas 4s ease-in-out infinite; }
+    @keyframes napas {
+      0%, 100% { transform: scale(1, 1); }
+      50% { transform: scale(1.012, 1.018); }
+    }
+    .kedip { transform-origin: 50% 50%; animation: kedip 4.5s ease-in-out infinite; }
+    @keyframes kedip {
+      0%, 94%, 100% { transform: scaleY(1); }
+      97% { transform: scaleY(0.1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .naik { opacity: 0; }
+    }
+  </style>
+
+  <!-- Latar lembut (tanpa background solid, tetap transparan) -->
+  <ellipse cx="390" cy="290" rx="340" ry="175" fill="#6C5CE7" fill-opacity="0.07"/>
+  <ellipse cx="300" cy="320" rx="200" ry="120" fill="#6C5CE7" fill-opacity="0.05"/>
+  <ellipse cx="390" cy="454" rx="300" ry="8" fill="#2B2D42" fill-opacity="0.08"/>
+
+  <!-- Bulan dan bintang -->
+  <g transform="translate(92 96)">
+    <g class="float f2">
+      <circle r="22" fill="#FFD66B" mask="url(#bulan)"/>
+    </g>
+  </g>
+  <g transform="translate(176 60)">
+    <g class="kerlip">
+      <path d="M0 -9 L2.4 -2.4 L9 0 L2.4 2.4 L0 9 L-2.4 2.4 L-9 0 L-2.4 -2.4 Z" fill="#FFC83D"/>
+    </g>
+  </g>
+  <g transform="translate(46 200)">
+    <g class="kerlip k2">
+      <path d="M0 -8 L2.2 -2.2 L8 0 L2.2 2.2 L0 8 L-2.2 2.2 L-8 0 L-2.2 -2.2 Z" fill="#FFC83D"/>
+    </g>
+  </g>
+  <g transform="translate(246 92)">
+    <g class="kerlip k3">
+      <path d="M0 -7 L2 -2 L7 0 L2 2 L0 7 L-2 2 L-7 0 L-2 -2 Z" fill="#FFB84D"/>
+    </g>
+  </g>
+
+  <!-- Dekorasi melayang -->
+  <g transform="translate(330 66)">
+    <g class="float f1">
+      <path d="M-8 0H8M0 -8V8" stroke="#6C5CE7" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(650 58)">
+    <g class="float f4">
+      <circle r="8" stroke="#FFB84D" stroke-width="3.5"/>
+    </g>
+  </g>
+  <g transform="translate(748 290)">
+    <g class="float f3">
+      <path d="M-8 0H8M0 -8V8" stroke="#FF7A9C" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g transform="translate(744 214)">
+    <g class="float f2">
+      <circle r="5" fill="#3DBB78"/>
+    </g>
+  </g>
+  <g transform="translate(40 420)">
+    <g class="float f4">
+      <path d="M-8 0H8M0 -8V8" stroke="#3DBB78" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Pesawat kertas (info refund lewat Telegram) -->
+  <g transform="translate(696 128)">
+    <g class="float f3">
+      <path d="M-26 -3 L26 -22 L11 22 L1 5 Z" fill="#2F6BFF"/>
+      <path d="M1 5 L26 -22 L-8 8 Z" fill="#1E4FD8"/>
+    </g>
+  </g>
+
+  <!-- Papan nama toko -->
+  <rect x="370" y="84" width="210" height="48" rx="12" fill="#6C5CE7"/>
+  <g transform="translate(396 108) scale(0.5)">
+    <path d="M0 -36 L30 -25 V5 C30 24 15 34 0 41 C-15 34 -30 24 -30 5 V-25 Z" fill="#FFFFFF"/>
+    <path d="M-11 2 L-3 11 L12 -8" stroke="#6C5CE7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="497" y="117" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">RuangOTP</text>
+
+  <!-- Badan toko -->
+  <rect x="312" y="140" width="326" height="308" rx="10" fill="#EEEBFE" stroke="#DAD6F7" stroke-width="2"/>
+
+  <!-- Bagian dalam toko (gelap) -->
+  <rect x="340" y="210" width="270" height="230" fill="#3A3F63"/>
+  <rect x="352" y="290" width="246" height="6" rx="3" fill="#4C5280"/>
+  <rect x="360" y="270" width="26" height="20" rx="3" fill="#6A6F96"/>
+  <rect x="394" y="276" width="20" height="14" rx="3" fill="#6A6F96"/>
+  <rect x="352" y="370" width="246" height="6" rx="3" fill="#4C5280"/>
+  <rect x="520" y="350" width="30" height="20" rx="3" fill="#6A6F96"/>
+  <rect x="560" y="356" width="22" height="14" rx="3" fill="#6A6F96"/>
+
+  <!-- Rolling door -->
+  <g class="shutter">
+    <rect x="340" y="210" width="270" height="230" fill="#B8BDD6"/>
+    <path d="M340 224H610 M340 238H610 M340 252H610 M340 266H610 M340 280H610 M340 294H610 M340 308H610 M340 322H610 M340 336H610 M340 350H610 M340 364H610 M340 378H610 M340 392H610 M340 406H610 M340 420H610" stroke="#9AA0C6" stroke-width="2"/>
+    <rect x="340" y="430" width="270" height="10" rx="3" fill="#8D93B5"/>
+    <rect x="455" y="431" width="40" height="8" rx="4" fill="#6A6F96"/>
+  </g>
+  <rect x="332" y="196" width="286" height="14" rx="6" fill="#8D93B5"/>
+
+  <!-- Ambang pintu -->
+  <rect x="324" y="440" width="302" height="8" rx="3" fill="#C9CFF5"/>
+
+  <!-- Kanopi bergaris -->
+  <g>
+    <path d="M300 132 H350 V166 a25 25 0 0 1 -50 0 Z" fill="#6C5CE7"/>
+    <path d="M350 132 H400 V166 a25 25 0 0 1 -50 0 Z" fill="#FFFFFF" stroke="#E4E7F5" stroke-width="1.5"/>
+    <path d="M400 132 H450 V166 a25 25 0 0 1 -50 0 Z" fill="#6C5CE7"/>
+    <path d="M450 132 H500 V166 a25 25 0 0 1 -50 0 Z" fill="#FFFFFF" stroke="#E4E7F5" stroke-width="1.5"/>
+    <path d="M500 132 H550 V166 a25 25 0 0 1 -50 0 Z" fill="#6C5CE7"/>
+    <path d="M550 132 H600 V166 a25 25 0 0 1 -50 0 Z" fill="#FFFFFF" stroke="#E4E7F5" stroke-width="1.5"/>
+    <path d="M600 132 H650 V166 a25 25 0 0 1 -50 0 Z" fill="#6C5CE7"/>
+  </g>
+
+  <!-- Papan TUTUP PERMANEN -->
+  <g class="jatuh">
+    <g class="ayun" style="transform-origin:475px 222px">
+      <circle cx="475" cy="222" r="4" fill="#6A6F96"/>
+      <path d="M475 222 L443 262 M475 222 L507 262" stroke="#6A6F96" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="425" y="262" width="100" height="62" rx="10" fill="#F25C7A" filter="url(#bayangan)"/>
+      <rect x="431" y="268" width="88" height="50" rx="7" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text x="475" y="297" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">TUTUP</text>
+      <text x="475" y="312" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">PERMANEN</text>
+    </g>
+  </g>
+
+  <!-- Gembok -->
+  <g class="pop">
+    <g class="ayun2" style="transform-origin:475px 412px">
+      <path d="M468 421 V414 a7 7 0 0 1 14 0 V421" stroke="#8D93B5" stroke-width="4"/>
+      <rect x="463" y="420" width="24" height="19" rx="5" fill="#FFC83D" stroke="#E39A00" stroke-width="2"/>
+      <circle cx="475" cy="428" r="2.5" fill="#B87400"/>
+      <rect x="474" y="428" width="2" height="6" rx="1" fill="#B87400"/>
+    </g>
+  </g>
+
+  <!-- Kardus di samping wanita -->
+  <rect x="96" y="400" width="64" height="48" rx="4" fill="#D9A66F"/>
+  <rect x="122" y="392" width="12" height="56" fill="#E8C28F" fill-opacity="0.85"/>
+  <rect x="92" y="390" width="72" height="14" rx="3" fill="#C98F55"/>
+
+  <!-- Wanita: kaki -->
+  <rect x="188" y="350" width="21" height="92" rx="10" fill="#2F3A8F"/>
+  <rect x="213" y="350" width="21" height="92" rx="10" fill="#2F3A8F"/>
+  <rect x="182" y="435" width="30" height="13" rx="6.5" fill="#2B2D42"/>
+  <rect x="210" y="435" width="30" height="13" rx="6.5" fill="#2B2D42"/>
+
+  <!-- Lengan kiri (turun) -->
+  <path d="M182 268 L170 326" stroke="#8B7CF6" stroke-width="14" stroke-linecap="round"/>
+  <path d="M170 326 L169 338" stroke="#F7C9A8" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="169" cy="340" r="7" fill="#F7C9A8"/>
+
+  <!-- Tubuh -->
+  <g class="napas">
+    <path d="M176 272 C176 256 192 250 206 250 C222 250 238 256 238 272 L242 362 L172 362 Z" fill="#6C5CE7"/>
+  </g>
+
+  <!-- Leher dan kepala -->
+  <rect x="199" y="234" width="14" height="22" rx="5" fill="#F7C9A8"/>
+  <circle cx="206" cy="172" r="13" fill="#3A2B3F"/>
+  <circle cx="206" cy="204" r="29" fill="#3A2B3F"/>
+  <circle cx="206" cy="208" r="26" fill="#F7C9A8"/>
+  <path d="M181 204 C183 182 229 180 231 204 C222 194 192 194 181 204 Z" fill="#3A2B3F"/>
+  <circle class="kedip" cx="197" cy="210" r="2.4" fill="#2B2D42"/>
+  <circle class="kedip" cx="215" cy="210" r="2.4" fill="#2B2D42"/>
+  <circle cx="190" cy="218" r="4" fill="#FF7A9C" fill-opacity="0.5"/>
+  <circle cx="222" cy="218" r="4" fill="#FF7A9C" fill-opacity="0.5"/>
+  <path d="M200 220 Q206 226 212 220" stroke="#B5524A" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Lengan kanan melambai -->
+  <path d="M234 268 L266 296" stroke="#8B7CF6" stroke-width="14" stroke-linecap="round"/>
+  <g class="lambai">
+    <path d="M266 296 L271 266" stroke="#8B7CF6" stroke-width="14" stroke-linecap="round"/>
+    <path d="M271 266 L275 246" stroke="#F7C9A8" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="276" cy="238" r="8" fill="#F7C9A8"/>
+  </g>
+
+  <!-- Hati terima kasih -->
+  <g transform="translate(280 214)">
+    <g class="naik">
+      <path d="M0 6 C-12 -2 -9 -12 0 -6 C9 -12 12 -2 0 6 Z" fill="#FF7A9C"/>
+    </g>
+  </g>
+  <g transform="translate(272 214)">
+    <g class="naik n2">
+      <path d="M0 6 C-12 -2 -9 -12 0 -6 C9 -12 12 -2 0 6 Z" fill="#FF7A9C" fill-opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- Tanaman -->
+  <g>
+    <path d="M702 404 C680 384 674 352 688 330 C706 350 712 380 702 404 Z" class="sway s2" fill="#2A9D63"/>
+    <path d="M702 404 C716 376 734 360 752 362 C750 384 730 402 702 404 Z" class="sway s3" fill="#3DBB78"/>
+    <path d="M702 404 C694 368 698 336 712 312 C726 340 722 376 702 404 Z" class="sway" fill="#34B070"/>
+    <path d="M678 410 H726 L720 450 H684 Z" fill="#E8744F"/>
+    <rect x="674" y="402" width="56" height="12" rx="5" fill="#D9633F"/>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0YjQxNGQ5Yi01MzI5LTQ1ZDItYWZhNS1kYTA5ZDIwZTAxMzQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLTDNIEGupVt2z1h2I238gUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozM2NhNzY4MC1iMjEwLTRiYWItYTAyOC00YzM3ODQwZWRjODdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNofFgxHi79umjw9Icn7RBwzwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggr6kBRt/rzDKnl6QVYLkm3Jd8fko/o9qPdjtQWWbQIfWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMOM5sIDZfZTPHykqyKXxjIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHz7zjOHabF2bYKvtJNyn89VSEltRgo16X/m0xqo0F+iZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTTuZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRiNDE0ZDliLTUzMjktNDVkMi1hZmE1LWRhMDlkMjBlMDEzNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjU0NzNkODFhLWM2NzUtNDNjNi1iNzFlLThjMGZkY2NmM2YzNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCvqQFG3+vMMqeXpBVguSbcl3x+Sj+j2o92O1BZZtAh9aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggDLJRzz0oYXwk4spbFASdgG+kcywyAEKdVNW1d+AmxvqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg0uzMirab+Sltc1sJxe5IXu4Bs3dbvnyBPrz5EZMlwYJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBBcGSBBqk5cfv9EBI7rbTxjcxsm078BkGEGbIwOQTxtFI6YmJ8cuLabkdS9ws1ps9DFF+8WzTmkPbDx9+QZKeY=</c2pa:manifest></metadata></svg>
