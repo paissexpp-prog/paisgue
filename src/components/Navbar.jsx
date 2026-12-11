@@ -11,14 +11,8 @@ export default function Navbar() {
     <nav className="fixed top-0 z-50 w-full border-b border-slate-200 bg-white/80 backdrop-blur-md transition-colors dark:border-slate-800 dark:bg-slate-950/80">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         
-        {/* LOGO UTAMA (DENGAN GAMBAR) */}
+        {/* LOGO UTAMA */}
         <Link to="/" className="flex items-center gap-3 group">
-          {/* Gambar Logo */}
-          <img 
-            src="https://postimg.cc/dLDqxsDK" 
-            alt="RuangOTP Logo" 
-            className="h-10 w-10 rounded-full object-cover shadow-sm border border-slate-200 dark:border-slate-700 transition-transform group-hover:scale-105"
-          />
           {/* Teks Logo (Warna menyesuaikan tema) */}
           <span className="text-xl font-bold tracking-tight text-slate-900 dark:text-white">
             RuangOTP

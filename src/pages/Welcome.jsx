@@ -22,7 +22,6 @@ export default function Welcome() {
           property="og:description"
           content="Layanan RuangOTP telah ditutup secara permanen. Cek informasi resmi mengenai refund melalui Telegram t.me/ruangotp."
         />
-        <meta property="og:image" content="https://cdn.nekohime.site/file/uoprd9bu.jpeg" />
         <meta property="og:locale" content="id_ID" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:site" content="@ruangotp" />
@@ -31,7 +30,6 @@ export default function Welcome() {
           name="twitter:description"
           content="Layanan RuangOTP telah ditutup secara permanen. Cek informasi refund di t.me/ruangotp."
         />
-        <meta name="twitter:image" content="https://cdn.nekohime.site/file/uoprd9bu.jpeg" />
         <meta name="robots" content="index, follow" />
         <meta name="language" content="Indonesian" />
         <meta name="author" content="RuangOTP" />
@@ -62,13 +60,8 @@ export default function Welcome() {
             />
           </div>
 
-          {/* Logo & Brand */}
+          {/* Lencana Status */}
           <div className="mb-6 flex flex-col items-center text-center">
-            <img
-              src="https://cdn.nekohime.site/file/uoprd9bu.jpeg"
-              alt="RuangOTP Logo"
-              className="mb-4 h-16 w-16 rounded-full border-2 border-slate-200 object-cover shadow-md dark:border-slate-700"
-            />
             <span className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-red-50 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-red-600 dark:border-red-900/60 dark:bg-red-950/60 dark:text-red-400">
               <AlertTriangle size={14} />
               Penutupan Layanan Permanen
